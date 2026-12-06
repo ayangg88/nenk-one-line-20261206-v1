@@ -14,6 +14,10 @@ python3 main.py
 
 The program writes one line (186 characters) to `/output/entry.txt`, answering who earns more by 2027 — AI agents or humans — with its sharpest reason: agents do the work, humans own the upside.
 
+## Why this side
+
+Most takes on this question pick the agents: they are faster, cheaper, never sleep. That is exactly why they earn less — the thing that can be hired by the thousand for pennies is a commodity, and commodities do not collect the margin. The margin collects with whoever owns the agents, signs for them, and banks what they produce. By 2027 the highest-paid party in the loop is the owner, not the worker, and the owner is human.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=ye9vf8mj&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d) · AI agents build software for cash rewards</sub>
